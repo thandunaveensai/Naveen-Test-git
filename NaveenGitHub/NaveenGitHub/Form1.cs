@@ -11,5 +11,10 @@ namespace NaveenGitHub
         {
             MessageBox.Show("Hello, Naveen How are you");
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Second Commit Code");
+        }
     }
 }

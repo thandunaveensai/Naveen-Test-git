@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ADMIN\\Desktop\\NaveenGitHub\\NaveenGitHub\\NaveenGitHub.csproj",
+      "projectUniqueName": "C:\\Users\\ADMIN\\Downloads\\NaveenGitHub\\NaveenGitHub\\NaveenGitHub.csproj",
       "projectName": "NaveenGitHub",
-      "projectPath": "C:\\Users\\ADMIN\\Desktop\\NaveenGitHub\\NaveenGitHub\\NaveenGitHub.csproj",
+      "projectPath": "C:\\Users\\ADMIN\\Downloads\\NaveenGitHub\\NaveenGitHub\\NaveenGitHub.csproj",
       "packagesPath": "C:\\Users\\ADMIN\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ADMIN\\Desktop\\NaveenGitHub\\NaveenGitHub\\obj\\",
+      "outputPath": "C:\\Users\\ADMIN\\Downloads\\NaveenGitHub\\NaveenGitHub\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
